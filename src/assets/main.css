@@ -1,0 +1,111 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --surface-paper: #F4F2EC;
+  --surface-card: #FCFBF8;
+  --surface-muted: #EAE6DC;
+  --surface-obsidian: #111215;
+  --surface-obsidian-elevated: #1A1C22;
+  --ink-primary: #111215;
+  --ink-secondary: #4D5059;
+  --ink-muted: #767A85;
+  --rule-hairline: #D8D3C8;
+  --rule-dark: rgba(255, 255, 255, 0.12);
+  --accent-cobalt: #1145B5;
+  --accent-cobalt-hover: #0B3591;
+  --accent-cobalt-soft: rgba(17, 69, 181, 0.08);
+  --accent-amber: #F2B705;
+  --accent-amber-ink: #7A5800;
+
+  --grid-paper-line: rgba(17, 18, 21, 0.045);
+  --grid-dark-bg: #111215;
+  --grid-dark-line: rgba(255, 255, 255, 0.04);
+
+  --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-sans: 'IBM Plex Sans', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+}
+
+.dark {
+  --surface-paper: #071124;
+  --surface-card: #0D1B36;
+  --surface-muted: #0A162D;
+  --surface-obsidian: #040B18;
+  --ink-primary: #F1F5FB;
+  --ink-secondary: #B6C4DC;
+  --ink-muted: #7D93B8;
+  --rule-hairline: #1E3A6E;
+  --accent-cobalt: #3B82F6;
+  --accent-cobalt-hover: #2563EB;
+
+  --grid-paper-line: rgba(59, 130, 246, 0.085);
+  --grid-dark-bg: #040B18;
+  --grid-dark-line: rgba(59, 130, 246, 0.09);
+}
+
+html {
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: var(--accent-cobalt) var(--surface-paper);
+  font-family: var(--font-sans);
+}
+
+html,
+body {
+  background-color: var(--surface-paper);
+  color: var(--ink-primary);
+  overflow-x: clip;
+  max-width: 100vw;
+  margin: 0;
+  padding: 0;
+  transition: background-color 220ms ease, color 220ms ease;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+}
+
+/* Blueprint technical grid texture (adapts to light paper / dark navy) */
+.bg-blueprint-paper {
+  background-color: var(--surface-paper);
+  background-image:
+    linear-gradient(to right, var(--grid-paper-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-paper-line) 1px, transparent 1px);
+  background-size: 64px 64px;
+  transition: background-color 220ms ease;
+}
+
+/* Blueprint technical grid texture (dark structural bands) */
+.bg-blueprint-dark {
+  background-color: var(--grid-dark-bg);
+  background-image:
+    linear-gradient(to right, var(--grid-dark-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-dark-line) 1px, transparent 1px);
+  background-size: 64px 64px;
+  transition: background-color 220ms ease;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--surface-paper);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--accent-cobalt);
+  border-radius: 9999px;
+  border: 2px solid var(--surface-paper);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-cobalt-hover);
+}
