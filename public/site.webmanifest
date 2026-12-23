@@ -1,11 +1,12 @@
 {
   "name": "Servicio Renault Lutecia - Taller Mecánico Especializado",
-  "short_name": "Taller Lutecia",
-  "description": "Taller mecánico especializado en autos Renault en Río de Luz, Ecatepec (Av. Carlos Hank González). Afinación, frenos, transmisiones, sistema eléctrico y escaneo con garantía escrita.",
+  "short_name": "Renault Lutecia",
+  "description": "Renault Lutecia: taller mecánico especializado en autos Renault en Río de Luz, Ecatepec (Av. Carlos Hank González). Afinación, frenos, transmisiones, sistema eléctrico y escaneo con garantía escrita.",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
-  "background_color": "#09090b",
-  "theme_color": "#0066cc",
+  "background_color": "#071124",
+  "theme_color": "#1E5AF0",
   "icons": [
     {
       "src": "/favicon-48x48.png",
